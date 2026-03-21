@@ -1,4 +1,4 @@
-# 🇨🇿 The Long Dark – Česká lokalizace
+# The Long Dark – Česká lokalizace
 
 [![Download Latest](https://img.shields.io/badge/Download-Latest%20Release-blue?style=for-the-badge)](https://github.com/LurkCZE/TheLongDark-Cestina/releases)
 
