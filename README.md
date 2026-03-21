@@ -2,7 +2,7 @@
 
 [![Download Latest](https://img.shields.io/badge/Download-Latest%20Release-blue?style=for-the-badge)](https://github.com/LurkCZE/TheLongDark-Cestina/releases)
 
-Neoficiální česká lokalizace pro **The Long Dark**.  
+Česká lokalizace pro **The Long Dark**.  
 Komunitní překlad, který přináší příběh i survival zážitek v češtině.
 
 ---
