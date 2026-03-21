@@ -1,0 +1,8 @@
+This project is an unofficial Czech localization for The Long Dark.
+
+All original game content belongs to Hinterland Studio Inc.
+
+This localization is provided for personal use only.
+Redistribution, modification, or commercial use without permission is not allowed.
+
+Created by LurkCZE.
