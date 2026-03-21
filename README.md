@@ -99,4 +99,3 @@ Další šíření nebo úpravy bez souhlasu autora nejsou povoleny.
 ## ❄️ Závěrem
 
 > Přežij v mrazivé divočině Great Bear Island…  
-> nově v češtině 🇨🇿
