@@ -1,9 +1,9 @@
-# TheLongDark-Cestina
+# TheLongDark - Czech Translation
 Unofficial Czech localization for The Long Dark. Community-driven translation bringing the game's story and survival experience to Czech players.
 
 ---
 
-# 🇨🇿 The Long Dark – Česká lokalizace
+# The Long Dark – Česká lokalizace
 
 Neoficiální česká lokalizace pro **The Long Dark**.  
 Komunitní překlad, který přináší příběh i survival zážitek v češtině.
