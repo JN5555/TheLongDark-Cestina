@@ -1,42 +1,38 @@
-# TheLongDark - Czech Translation
-Unofficial Czech localization for The Long Dark. Community-driven translation bringing the game's story and survival experience to Czech players.
+# 🇨🇿 The Long Dark – Česká lokalizace
 
----
-
-# The Long Dark – Česká lokalizace
+[![Download Latest](https://img.shields.io/badge/Download-Latest%20Release-blue?style=for-the-badge)](https://github.com/LurkCZE/TheLongDark-Cestina/releases)
 
 Neoficiální česká lokalizace pro **The Long Dark**.  
 Komunitní překlad, který přináší příběh i survival zážitek v češtině.
 
 ---
 
+## 📥 Stažení
+
+➡️ **[Stáhnout nejnovější verzi](https://github.com/LurkCZE/TheLongDark-Cestina/releases)**  
+
+---
+
 ## 🧊 O projektu
 
-Cílem tohoto projektu je zpřístupnit díky překladu hru **The Long Dark** českým hráčům.
+Cílem tohoto projektu je zpřístupnit hru **The Long Dark** českým hráčům.
 
-- 🎮 Survival zážitek kompletně v češtině  
+- 🎮 Kompletní survival zážitek v češtině  
 - 📖 Podpora příběhového režimu (Wintermute)  
 - 🧩 Pravidelné aktualizace a vylepšení  
 
 ---
 
-## ⚠️ Upozornění
-
-Toto je **fanouškovská lokalizace**.
-
-**The Long Dark** je majetkem společnosti *Hinterland Studio Inc.*  
-Tento projekt není oficiálně podporován ani schválen vývojáři.
-
----
-
 ## 📦 Instalace
 
-1. Stáhni nejnovější instalátor ze sekce **Releases**  
-2. Spusť instalátor jako správce  
-3. Vyber složku s hrou (instalátor ji zkusí najít automaticky)  
-4. Dokonči instalaci  
+```bash
+1. Stáhni .exe soubor
+2. Spusť instalátor jako správce
+3. Vyber složku s hrou (automatická detekce podporována)
+4. Dokonči instalaci
+```
 
-✔️ Podporované verze:
+✔️ **Podporované verze**
 - Steam  
 - Epic Games  
 
@@ -44,24 +40,31 @@ Tento projekt není oficiálně podporován ani schválen vývojáři.
 
 ## 🔄 Odinstalace
 
-- Použij přiložený odinstalátor
-  
+- Použij přiložený odinstalátor  
+- Původní soubory hry budou automaticky obnoveny  
+
 ---
 
-## ❤️ Autoři a poděkování
+## ⚠️ Upozornění
 
-**Autor české lokalizace:** LurkCZE  
+> Toto je **fanouškovská lokalizace**  
+> The Long Dark je majetkem *Hinterland Studio Inc.*  
+> Tento projekt není oficiálně podporován ani schválen vývojáři.
 
-**Korekce textu:** Drejks  
+---
 
-**Speciální poděkování komunitě za pomoc, testování a zpětnou vazbu!**
+## ❤️ Autoři
+
+- **LurkCZE** – překlad  
+- **Drejks** – korekce  
+
+🙏 Děkuji komunitě za pomoc, testování a zpětnou vazbu  
 
 ---
 
 ## 💬 Komunita
 
-Připoj se k CZ/SK komunitě:
-
+💬 Připoj se na Discord:  
 👉 https://discord.gg/JQqcpqdEmP  
 
 ---
@@ -76,9 +79,11 @@ Pokud se ti lokalizace líbí, můžeš projekt podpořit:
 
 ## 📊 Stav projektu
 
-🟢 Aktivně vyvíjeno (od prosince 2019)
-🟢 Podpora komunity  
-🟡 Průběžné aktualizace  
+| Stav | Informace |
+|------|----------|
+| 🟢 | Aktivně vyvíjeno (od prosince 2019) |
+| 🟢 | Podpora komunity |
+| 🟡 | Průběžné aktualizace |
 
 ---
 
@@ -93,4 +98,5 @@ Další šíření nebo úpravy bez souhlasu autora nejsou povoleny.
 
 ## ❄️ Závěrem
 
-Přežij v mrazivé divočině Great Bear Island…  
+> Přežij v mrazivé divočině Great Bear Island…  
+> nově v češtině 🇨🇿
